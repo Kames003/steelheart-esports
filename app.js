@@ -435,3 +435,43 @@ addEventListener('hashchange', () => present(location.hash === '#live'));
 
 onScroll();
 })();
+
+/* ---------- vizualizácie v2 ---------- */
+(() => {
+  // príbeh: pripnutý rok a koľaj
+  const st = document.getElementById('story'), now = document.getElementById('story-now');
+  if (st && now) {
+    const rows = [...st.querySelectorAll('.row')];
+    const lbl = r => r.classList.contains('both') ? 'obe koľaje' : (r.classList.contains('ost') ? 'Ostrava' : 'Esport');
+    const upd = () => {
+      const b = st.getBoundingClientRect(), mid = innerHeight * 0.45;
+      const inView = b.top < mid && b.bottom > mid;
+      now.classList.toggle('on', inView);
+      if (!inView) return;
+      let cur = rows[0];
+      for (const r of rows) { if (r.getBoundingClientRect().top < mid) cur = r; else break; }
+      const t = cur.querySelector('.yr').textContent + ' · ' + lbl(cur);
+      const s = now.firstElementChild; if (s.textContent !== t) s.textContent = t;
+    };
+    addEventListener('scroll', upd, { passive: true }); upd();
+  }
+
+  // Gong: prepojenie schémy a legendy
+  const zs = [...document.querySelectorAll('[data-z]')];
+  const hi = (z, on) => zs.forEach(el => { if (el.dataset.z === z) el.classList.toggle('on', on); });
+  zs.forEach(el => {
+    el.addEventListener('mouseenter', () => hi(el.dataset.z, true));
+    el.addEventListener('mouseleave', () => hi(el.dataset.z, false));
+  });
+
+  // Halda Lab: ilustračná heatmapa (pevný vzor, nie reálne dáta)
+  const h = document.getElementById('lab-heat');
+  if (h) {
+    const spots = [[3, 2, 2.2], [10, 3, 1.8], [7, 6, 2.6], [12, 7, 1.4]];
+    for (let y = 0; y < 9; y++) for (let x = 0; x < 14; x++) {
+      let v = 0.04;
+      spots.forEach(([sx, sy, r]) => { const d = Math.hypot(x - sx, y - sy); v += Math.max(0, 1 - d / (r * 1.6)) * 0.85; });
+      const i = document.createElement('i'); i.style.opacity = Math.min(1, v).toFixed(2); h.appendChild(i);
+    }
+  }
+})();

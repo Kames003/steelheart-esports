@@ -118,6 +118,7 @@
       <p class="lead">Dve dejiny, ktoré bežali vedľa seba. Vľavo mesto, ktoré žilo z uhlia a ocele. Vpravo hry, z ktorých sa stal globálny šport. V roku 2026 sa obe koľaje stretávajú.</p>
     </div>
     <div class="story-head"><span>Ostrava</span><span></span><span>Esport</span></div>
+    <div class="story-now" id="story-now" aria-hidden="true"><span>1763 · Ostrava</span></div>
     <div class="story" id="story">
       <div class="fill" id="story-fill"></div>
       <div class="row ost reveal"><div class="yr">1763</div><div class="card"><b>Uhlie v údolí Burně</b><p>Mlynár Jan Augustin z Klimkovíc nachádza prvé doložené uhlie na Ostravsku.<sup class="src"><a href="#z34">34</a></sup></p></div></div>
@@ -395,6 +396,21 @@
         <li>Uzavreté slúchadlá: hráči nepočujú casterov ani publikum.</li>
         <li>Technická kontrola podľa checklistu hodinu pred každým eventom.</li></ul></div>
     </div>
+    <h3 class="viz-h">Ako tečie hra a stream</h3>
+    <div class="flow reveal" role="img" aria-label="Schéma: herné stanice cez switch a VLAN na CS2 server v EB317 alebo na servery Riotu a Valve; stream PC cez univerzitnú sieť na Twitch, záloha 5G a UPS">
+      <div class="lane"><span class="lane-n">Hra</span>
+        <div class="fn"><b>Herné stanice</b><span>jeden obraz disku</span></div>
+        <div class="fn"><b>Switch · VLAN</b><span>kábel, QoS od IT VŠB</span></div>
+        <div class="fn hot"><b>CS2 server</b><span>v EB317, minimálny ping</span><em>UPS</em></div>
+        <div class="fn ext"><b>Riot · Valve</b><span>LoL, Valorant, Dota 2</span></div>
+      </div>
+      <div class="lane"><span class="lane-n">Stream</span>
+        <div class="fn"><b>Observer · kamery</b><span>hra, casteri, učebňa</span></div>
+        <div class="fn hot"><b>Stream PC</b><span>OBS + overlay</span><em>UPS</em></div>
+        <div class="fn"><b>Sieť VŠB</b><span>záloha: 5G modem</span></div>
+        <div class="fn ext"><b>Twitch</b><span>twitch.tv/steelheartgg</span></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -446,6 +462,15 @@
     </div>
 
     <h3 style="margin:3.5rem 0 1rem" id="propagacia">Koľko platíme ľuďom, ktorí nás promujú</h3>
+    <div class="pyr-wrap reveal">
+      <div class="pyr" role="img" aria-label="Pyramída tvorcov: široká základňa nano tvorcov, menej mikro tvorcov, mid len výnimočne">
+        <div class="pl p-mid"><b>Mid</b><span>100 – 500 tis. sledovateľov · len pri launchi dresu</span></div>
+        <div class="pl p-mik"><b>Mikro</b><span>10 – 30 tis. · od roku 2, 3 spolupráce mesačne</span></div>
+        <div class="pl p-nan"><b>Nano</b><span>1 – 10 tis. · základ roku 1: watch party, barter</span></div>
+      </div>
+      <div class="pyr-side"><p class="eyebrow">Mimo pyramídy</p><h3 style="margin-top:.5rem">Ambasádor</h3><p class="muted">Regionálny streamer a tvár organizácie. Fix za stream + 10 % z merchu kúpeného cez jeho promo kód.</p><p class="muted" style="margin-top:.8rem">Čím nižšie v pyramíde, tým lacnejší dosah a bližšie k Ostrave. Preto staviame na širokej základni.</p></div>
+    </div>
+
     <div class="tbl-wrap">
       <table>
         <thead><tr><th>Tvorca</th><th>Sledovatelia</th><th class="r">Trhová cena (ČR 2026)</th><th>Náš model</th></tr></thead>
@@ -605,19 +630,35 @@
     <div class="cal" id="cal"></div>
     <p class="legend"><span class="p1">Fárame</span><span class="p2">Šichta</span><span class="p3">Odpich</span><span class="p4">Halda</span><span class="p5">Zdař Bůh</span></p>
 
-    <div class="tbl-wrap" style="margin-top:2rem">
-      <table>
-        <thead><tr><th>KPI</th><th class="r">Po 6 mesiacoch</th><th class="r">Po 12 mesiacoch</th><th>Prečo práve toto číslo</th></tr></thead>
-        <tbody>
-          <tr><td>Sledovatelia spolu</td><td class="r">5 000</td><td class="r">15 000</td><td>hlavný argument pri rokovaní so sponzorom</td></tr>
-          <tr><td>Discord členovia</td><td class="r">800</td><td class="r">2 000</td><td>publikum pre merch a Šichtu</td></tr>
-          <tr><td>Priemer divákov zápasu</td><td class="r">80</td><td class="r">250</td><td>domáca LoL liga má priemer 152 divákov, chceme ju poraziť</td></tr>
-          <tr><td>Platiaci členovia Šichty</td><td class="r">20</td><td class="r">40</td><td>Sinners fanklub ako benchmark: 530 Kč za sezónu<sup class="src"><a href="#z22">22</a></sup></td></tr>
-          <tr><td>Fanúšikovia 30+ na Facebooku</td><td class="r">500</td><td class="r">2 000</td><td>publikum B, ktoré kupuje vstupenky a dresy ako darček</td></tr>
-          <tr><td>Oslovené firmy z MSK</td><td class="r">30</td><td class="r">60</td><td>publikum C, bežná úspešnosť B2B oslovenia je nízka, preto potrebujeme objem</td></tr>
-          <tr><td>Podpísaní partneri</td><td class="r">3</td><td class="r">6</td><td>1 hlavný + 5 menších = príjem zo scenára Garáž</td></tr>
-        </tbody>
-      </table>
+    <div class="goals" style="margin-top:2rem">
+      <div class="goal reveal"><p class="k-n">Sledovatelia spolu</p>
+        <div class="k-row"><span>6 mes.</span><div class="k-bar"><i style="width:33%"></i></div><b>5 000</b></div>
+        <div class="k-row"><span>12 mes.</span><div class="k-bar"><i class="full" style="width:100%"></i></div><b>15 000</b></div>
+        <p class="k-w">hlavný argument pri rokovaní so sponzorom</p></div>
+      <div class="goal reveal"><p class="k-n">Discord členovia</p>
+        <div class="k-row"><span>6 mes.</span><div class="k-bar"><i style="width:40%"></i></div><b>800</b></div>
+        <div class="k-row"><span>12 mes.</span><div class="k-bar"><i class="full" style="width:100%"></i></div><b>2 000</b></div>
+        <p class="k-w">publikum pre merch a Šichtu</p></div>
+      <div class="goal reveal"><p class="k-n">Priemer divákov zápasu</p>
+        <div class="k-row"><span>6 mes.</span><div class="k-bar"><i style="width:32%"></i></div><b>80</b></div>
+        <div class="k-row"><span>12 mes.</span><div class="k-bar"><i class="full" style="width:100%"></i></div><b>250</b></div>
+        <p class="k-w">domáca LoL liga má priemer 152 divákov, chceme ju poraziť</p></div>
+      <div class="goal reveal"><p class="k-n">Platiaci členovia Šichty</p>
+        <div class="k-row"><span>6 mes.</span><div class="k-bar"><i style="width:50%"></i></div><b>20</b></div>
+        <div class="k-row"><span>12 mes.</span><div class="k-bar"><i class="full" style="width:100%"></i></div><b>40</b></div>
+        <p class="k-w">Sinners fanklub ako benchmark: 530 Kč za sezónu<sup class="src"><a href="#z22">22</a></sup></p></div>
+      <div class="goal reveal"><p class="k-n">Fanúšikovia 30+ na Facebooku</p>
+        <div class="k-row"><span>6 mes.</span><div class="k-bar"><i style="width:25%"></i></div><b>500</b></div>
+        <div class="k-row"><span>12 mes.</span><div class="k-bar"><i class="full" style="width:100%"></i></div><b>2 000</b></div>
+        <p class="k-w">publikum B, ktoré kupuje vstupenky a dresy ako darček</p></div>
+      <div class="goal reveal"><p class="k-n">Oslovené firmy z MSK</p>
+        <div class="k-row"><span>6 mes.</span><div class="k-bar"><i style="width:50%"></i></div><b>30</b></div>
+        <div class="k-row"><span>12 mes.</span><div class="k-bar"><i class="full" style="width:100%"></i></div><b>60</b></div>
+        <p class="k-w">publikum C, B2B oslovenie má nízku úspešnosť, preto potrebujeme objem</p></div>
+      <div class="goal reveal"><p class="k-n">Podpísaní partneri</p>
+        <div class="k-row"><span>6 mes.</span><div class="k-bar"><i style="width:50%"></i></div><b>3</b></div>
+        <div class="k-row"><span>12 mes.</span><div class="k-bar"><i class="full" style="width:100%"></i></div><b>6</b></div>
+        <p class="k-w">1 hlavný + 5 menších = príjem zo scenára Garáž</p></div>
     </div>
 
     <h3 style="margin:3rem 0 1rem">Spolupráce a co-marketing</h3>
@@ -672,6 +713,48 @@
     <p class="note">Ceny vstupeniek vychádzajú z MČR v Brne (250 Kč za deň).<sup class="src"><a href="#z27">27</a></sup> Prenájom Gongu sa nezverejňuje, preto uvádzame odhad. Rokovanie s Dolnými Vítkovicami je prvý krok.</p>
     <p class="note">Prenájom PC počíta s hardvérovým partnerom alebo množstevnou zľavou. Pre porovnanie: herný notebook stojí v bežnom cenníku 2 200 Kč bez DPH za deň,<sup class="src"><a href="#z51">51</a></sup> kancelársky PC 600 Kč za deň a pri viacdňovom prenájme sa cena dohaduje individuálne.<sup class="src"><a href="#z52">52</a></sup> Bez partnera by 30 PC na 3 dni vyšlo asi na 198 000 Kč.</p>
     <p class="note">Prečo 30 PC: 10 na pódiu (2 tímy × 5 hráčov), 10 vo warm-up zóne pre tímy ďalšieho zápasu, 2 v 1v1 aim aréne, 3 v retro kútiku, 2 na stream a observera, 2 záložné stanice pri výpadku na pódiu a 1 admin desk s lokálnym CS2 serverom a Halda Labom.</p>
+    <h3 class="viz-h">Gong počas Forge Cupu</h3>
+    <div class="gong-grid">
+      <div class="gong reveal" role="img" aria-label="Schéma haly Gong: pódium s 10 PC, za ním warm-up zóna, v strede tribúna, dole fan zóna Halda s aim arénou a retro kútikom, stánky partnerov a VIP zóna, réžia a admin pri pódiu">
+        <div class="gz z-stage" data-z="stage"><b>Pódium</b><span>10 PC</span></div>
+        <div class="gz z-warm" data-z="warm"><b>Warm-up</b><span>10 PC</span></div>
+        <div class="gz z-crew" data-z="crew"><b>Réžia · admin</b><span>2 + 1 PC</span></div>
+        <div class="gz z-spare" data-z="spare"><b>Záloha</b><span>2 PC</span></div>
+        <div class="gz z-crowd" data-z="crowd"><b>Tribúna</b><span>až 1 500 ľudí</span></div>
+        <div class="gz z-aim" data-z="aim"><b>Aim aréna</b><span>2 PC</span></div>
+        <div class="gz z-retro" data-z="retro"><b>Retro kútik</b><span>3 PC</span></div>
+        <div class="gz z-part" data-z="part"><b>Partneri · VIP</b><span>stánky, B2B</span></div>
+      </div>
+      <ul class="gong-leg clean">
+        <li data-z="stage"><b>Pódium · 10 PC</b> 5v5 na očiach sály, jednotný obraz disku, vlastné configy hráčov.</li>
+        <li data-z="warm"><b>Warm-up · 10 PC</b> Zákulisie, kde sa ďalší dva tímy rozohrávajú pred zápasom.</li>
+        <li data-z="crew"><b>Réžia a admin · 3 PC</b> OBS, observer a grafika prenosu, pavúk a lokálny CS2 server, Halda Lab.</li>
+        <li data-z="spare"><b>Záloha · 2 PC</b> Okamžitá náhrada pri výpadku na pódiu.</li>
+        <li data-z="aim"><b>Fan zóna Halda: aim aréna · 2 PC</b> Rýchle 1v1 duely divákov o merch.</li>
+        <li data-z="retro"><b>Fan zóna Halda: retro kútik · 3 PC</b> Spacewar!, Quake, CS 1.6. History of Esport na dotyk.</li>
+        <li data-z="part"><b>Partneri a VIP</b> Stánky úrovní Oceľ a Srdce, živá ukážka Halda Labu, networking firiem.</li>
+      </ul>
+    </div>
+    <p class="note">Schéma rozloženia, nie presný pôdorys. Gong je bývalý plynojem s kruhovým pôdorysom, preto kruh. Spolu 30 PC.</p>
+
+    <h3 class="viz-h">Víkend v Gongu</h3>
+    <div class="wk reveal">
+      <div class="wk-axis"><span></span><span style="grid-column:2/span 2">9:00</span><span style="grid-column:6/span 2">11:00</span><span style="grid-column:10/span 2">13:00</span><span style="grid-column:14/span 2">15:00</span><span style="grid-column:18/span 2">17:00</span><span style="grid-column:22/span 2">19:00</span><span style="grid-column:26/span 2">21:00</span><span style="grid-column:30/span 2">23:00</span></div>
+      <div class="wk-day"><b class="wk-d">Piatok</b>
+        <div class="wb b-tech" style="grid-column:12/26"><b>Stavba</b><span>pódium, PC, sieť, test streamu a zvuku</span></div></div>
+      <div class="wk-day"><b class="wk-d">Sobota</b>
+        <div class="wb b-open" style="grid-column:2/4"><b>Brány</b><span>akreditácia</span></div>
+        <div class="wb b-val" style="grid-column:4/13"><b>Valorant</b><span>2 × semifinále BO3</span></div>
+        <div class="wb b-tech" style="grid-column:13/14" title="Prestavba na CS2"><b>⇄</b></div>
+        <div class="wb b-cs" style="grid-column:14/23"><b>CS2</b><span>2 × semifinále BO3</span></div>
+        <div class="wb b-fun" style="grid-column:24/30"><b>After-party</b><span>18+</span></div></div>
+      <div class="wk-day"><b class="wk-d">Nedeľa</b>
+        <div class="wb b-open" style="grid-column:4/8"><b>Showmatch</b><span>exhibícia s partnermi</span></div>
+        <div class="wb b-val" style="grid-column:9/16"><b>Finále Valorant</b><span>BO3 + trofej</span></div>
+        <div class="wb b-cs" style="grid-column:17/24"><b>Finále CS2</b><span>BO3 + trofej + Štajgr turnaja</span></div></div>
+    </div>
+    <p class="legend"><span class="lv">Valorant</span><span class="lc">CS2</span><span class="lo">program pre divákov</span><span class="lt">technika</span></p>
+
   </div>
 </section>
 
@@ -687,6 +770,17 @@
       <div class="panel rivets"><p class="eyebrow">Výkon</p><h3 style="margin-top:.6rem">Halda Lab</h3><p>Dátový lab s VŠB. Študenti informatiky stavajú nástroj, ktorý pomocou AI automaticky taguje demo záznamy a sleduje formu hráčov. Názov je slovná hračka: halda ako banská halda aj ako dátová štruktúra heap. Tím získa analytiku pro úrovne, univerzita výskumné dáta a študenti tému záverečnej práce.</p></div>
       <div class="panel rivets"><p class="eyebrow">Talent</p><h3 style="margin-top:.6rem">Akadémia MSK</h3><p>Stredoškolská liga Moravskoslezského kraja s tréningami v EB317, ktorú prevádzkuje spolok. Je postavená tak, aby spĺňala podmienky ostravského grantu „Volný čas" (max. 250 000 Kč) aj programu Erasmus+.<sup class="src"><a href="#z31">31</a></sup><sup class="src"><a href="#z32">32</a></sup> Hráči pod 15 rokov smú súťažne hrať len s povolením úradu práce.<sup class="src"><a href="#z29">29</a></sup></p></div>
     </div>
+    <div class="lab reveal">
+      <div class="lab-head"><p class="eyebrow">Halda Lab · ukážka rozhrania</p><span class="tag-un">ilustračné dáta</span></div>
+      <div class="lab-grid">
+        <div class="lab-box"><p class="lab-t">Kde Koks umiera · Mirage</p><div class="heat" id="lab-heat" aria-label="Ilustračná heatmapa úmrtí hráča na mape" role="img"></div></div>
+        <div class="lab-box"><p class="lab-t">Forma · rating posledných 10 zápasov</p>
+          <svg viewBox="0 0 300 120" class="spark" role="img" aria-label="Ilustračný graf formy hráča, stúpajúci trend"><polyline points="0,90 33,84 66,95 100,70 133,74 166,58 200,62 233,44 266,40 300,28" fill="none" stroke="var(--melt)" stroke-width="3" stroke-linejoin="round"/><line x1="0" y1="70" x2="300" y2="70" stroke="var(--rivet-2)" stroke-dasharray="4 4"/></svg>
+          <p class="muted" style="font-size:.85rem">Prerušovaná čiara = priemer tímu.</p></div>
+        <div class="lab-box"><p class="lab-t">AI tagy z dema</p>
+          <ul class="clean lab-tags"><li><b>14:22</b> clutch 1v3 · B site</li><li><b>18:05</b> retake A · neúspešný</li><li><b>21:40</b> eco kolo · výhra</li><li><b>27:12</b> entry bez podpory</li></ul></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -696,6 +790,22 @@
     <div class="s-head">
       <p class="eyebrow">Riziká a legislatíva</p>
       <h2>Na čo dávame pozor</h2>
+    </div>
+    <div class="rmx-wrap reveal">
+      <div class="rmx-y"><span>Dopad</span></div>
+      <div class="rmx" role="img" aria-label="Matica rizík: dopad krát pravdepodobnosť">
+        <div class="rc rm"></div>
+        <div class="rc rh"><span>Stávkoví sponzori</span></div>
+        <div class="rc rh"><span>Finančná udržateľnosť</span></div>
+        <div class="rc rl"><span>Maloletí hráči</span></div>
+        <div class="rc rm"><span>Švarcsystém</span></div>
+        <div class="rc rh"><span>Status esportu</span></div>
+        <div class="rc rl"></div>
+        <div class="rc rl"><span>Wellbeing hráčov</span></div>
+        <div class="rc rm"></div>
+      </div>
+      <div class="rmx-x"><span>nízka</span><span>stredná</span><span>vysoká</span></div>
+      <p class="rmx-xl">Pravdepodobnosť →</p>
     </div>
     <div class="grid g2">
       <div class="panel risk"><span class="sev hi">vysoké</span><div><h3 style="font-size:1.2rem">Stávkoví sponzori</h3><p class="muted">Zákon povinne vyžaduje varovanie MF a obmedzenie 18+. Logo stávkovky nesmie byť na dresoch mladistvých a pokuta je až 5 mil. Kč. Navyše hrozí strata VŠB a dôvery regiónu. <b style="color:var(--steel)">Opatrenie:</b> v rokoch 1 – 2 stávkové kancelárie neberieme vôbec. Neskôr len pre profi divíziu 18+ za prísnych podmienok (<a href="#partneri">politika partnerstiev</a>).<sup class="src"><a href="#z28">28</a></sup></p></div></div>
