@@ -178,7 +178,7 @@ const P = {
     p_amb:10000,p_micro_n:3,p_micro_price:6000,p_ads:8000,
     o_soft:4000,o_boot_n:2,o_boot_price:30000,o_travel:60000,o_fees:30000,
     t_found:10000,t_legal:30000,t_tm:5000,t_brand:20000,t_web:15000,t_jersey_n:40,t_jersey_price:900,t_stream:60000,t_gear:72000,
-    r_main:850000,r_part_n:6,r_part_avg:100000,r_merch_n:600,r_merch_margin:350,r_prize:400000,r_grant:250000,r_creator:10000,r_tourn:80000,r_shichta:200,
+    r_main:850000,r_part_n:6,r_part_avg:100000,r_merch_n:600,r_merch_margin:350,r_prize:400000,r_grant:250000,r_creator:10000,r_tourn:97000,r_shichta:200,
     c_cap:600000},
   pro:{st_cs:30000,st_lol:25000,st_val:22000,st_dota:18000,co_cs:30000,co_lol:25000,co_val:22000,co_dota:18000,subs:true,
     s_mgr:45000,s_content:30000,s_social:28000,s_design:25000,s_acc:8000,
